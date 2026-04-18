@@ -1,0 +1,25 @@
+/* pages/quanpri/quanpri.wxss */
+.title{
+  font-size: x-large;
+  color: red;
+}
+.text{
+  color: red;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+view{
+  margin-bottom: 15rpx;
+}
+.c
+input{
+  height: 2rem;
+  text-align: center;
+  line-height: 2rem;
+  font: 1em sans-serif;
+}

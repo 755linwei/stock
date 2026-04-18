@@ -1,0 +1,34 @@
+<view class="container">
+<text style="text-align: center;">注意：请勿重复添加代码</text>
+<view class="head">
+<text>代码</text>
+<text>名称</text>
+<text>现价</text>
+<text>获取数据时间</text>
+<text>删除</text>
+	</view>
+	<view wx:for="{{selfStockList}}" wx:key="code" class="item">
+		<text>{{item.code}}</text>
+		<text>{{item.name}}</text>
+		<text>{{item.price}}</text>
+		<text>{{item.time}}</text>
+    <view bindtap="del" data-code="{{item.code}}" class="del">
+      <van-icon name="delete" color="red" size="20px"/>
+    </view>
+	</view>
+
+  <van-button round hairline type="primary" class="button" bind:tap="showPopup">添加</van-button>
+ 
+  <!-- 弹出层组件 -->
+  <!-- <van-cell title="展示弹出层" is-link bind:click="showPopup" /> -->
+
+<van-popup  position="top" show="{{ show }}" closeable bind:close="onClose" close-icon="none">
+	代码：<input class="input" type="text" model:value="{{editCode}}" />
+		名称：<input class="input" type="text" model:value="{{editName}}" />
+		现价：<input class="input" type="text" model:value="{{editPrice}}" />
+		获取数据时间：<input class="input" type="text" model:value="{{editTime}}" />
+		<button id="qd" bindtap="qd">确定</button>
+		<button id="qx" bindtap="qx" >取消</button>
+</van-popup>
+</view>
+<van-toast id="van-toast" position="top" />

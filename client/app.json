@@ -1,0 +1,85 @@
+{
+  "pages": [
+    "pages/welcome/welcome",
+    "pages/index/index",
+    "pages/market/market",
+    "pages/self/self",
+    "pages/my/my",
+    "pages/statistics/statistics",
+    "pages/login/login"
+  ],
+  "subpackages": [
+    {
+      "root": "pkgA",
+      "name": "p1",
+      "pages": [
+        "pages/qua/qua",
+        "pages/wrs/wrs"
+      ],
+      "independent": true
+    }
+  ],
+  "window": {
+    "navigationBarTitleText": "华宝智投",
+    "navigationBarBackgroundColor": "#2b4b6b",
+    "onReachBottomDistance": 100,
+    "enablePullDownRefresh": true,
+    "backgroundColor": "#00FFFF",
+    "backgroundTextStyle": "light",
+    "navigationBarTextStyle": "black"
+  },
+  "usingComponents": {
+    "van-field": "@vant/weapp/field/index",
+    "van-button": "@vant/weapp/button/index",
+    "van-cell-group": "@vant/weapp/cell-group/index",
+    "van-nav-bar": "@vant/weapp/nav-bar/index", 
+    "van-grid": "@vant/weapp/grid/index",
+    "van-grid-item": "@vant/weapp/grid-item/index", 
+    "van-cell": "@vant/weapp/cell/index",
+    "van-notice-bar": "@vant/weapp/notice-bar/index",
+    "van-image": "@vant/weapp/image/index",
+    "van-divider": "@vant/weapp/divider/index",
+    "van-tab": "@vant/weapp/tab/index",
+    "van-tabs": "@vant/weapp/tabs/index",
+    "van-dropdown-menu": "@vant/weapp/dropdown-menu/index",
+    "van-dropdown-item": "@vant/weapp/dropdown-item/index",
+    "van-icon": "@vant/weapp/icon/index",
+    "van-dialog": "@vant/weapp/dialog/index",
+    "nowprice": "/components/nowprice/nowprice",
+    "van-toast": "@vant/weapp/toast/index"
+
+  },
+  "tabBar": {
+    "selectedColor": "#1c1c1b",
+    "position": "bottom",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "images/tabBar/首页-未选中.png",
+        "selectedIconPath": "images/tabBar/首页-选中.png"
+      },
+      {
+        "pagePath": "pages/market/market",
+        "text": "行情",
+        "iconPath": "images/tabBar/行情-未选中.png",
+        "selectedIconPath": "images/tabBar/行情-选中.png"
+      },
+      {
+        "pagePath": "pages/self/self",
+        "text": "自选",
+        "iconPath": "images/tabBar/自选-未选中.png",
+        "selectedIconPath": "images/tabBar/自选-选中.png"
+      },
+      {
+        "pagePath": "pages/my/my",
+        "text": "我的",
+        "iconPath": "images/tabBar/交易-未选中.png",
+        "selectedIconPath": "images/tabBar/交易-选中.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+    "lazyCodeLoading": "requiredComponents"
+  
+}

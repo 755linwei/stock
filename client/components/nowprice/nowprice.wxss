@@ -1,0 +1,17 @@
+/* components/nowprice/nowprice.wxss */
+
+van-row{
+color: black;
+text-align:start;
+}
+van-row van-col span{
+  color: blue;
+}
+.stockInfo{
+  margin: 5px auto;
+  text-align: center;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+}

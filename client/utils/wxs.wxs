@@ -1,0 +1,10 @@
+//给数字后面显示%
+function toPercent(num){
+  return num.toString()+'%'}
+//给数字后面显示%
+function toPercent(num){
+  return num.toString()+'%'}
+
+  module.exports={
+
+  }

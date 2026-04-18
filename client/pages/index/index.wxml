@@ -1,0 +1,37 @@
+<view class="container">
+  <!-- 轮播图 -->
+  <view class="banner">
+    <swiper autoplay indicator-dots circular indicator-color='#FFFFF' interval='3000'>
+      <swiper-item wx:for="{{banner_list}}" wx:key="*this">
+        <image src="{{item.img}}" mode="widthFix" />
+      </swiper-item>
+    </swiper>
+  </view>
+
+  <!-- 通知 -->
+  <van-notice-bar left-icon="volume-o" text="{{notice}}" />
+
+  <!-- 快捷入口 -->
+  <van-grid column-num="3" >
+    <van-grid-item icon="/images/menu/ht.png" text="全球" bind:click="gotoCollection"/>
+    <van-grid-item icon="/images/menu/wyf.png" text="A股" bind:click="gotoActivity"/>
+    <van-grid-item icon="/images/menu/wygl.png" text="港股" bind:click="gotoFace"/>
+    <van-grid-item icon="/images/menu/wylx.png" text="美股" bind:click="gotoVoice"/>
+    <van-grid-item icon="" text="ETF" />
+    <van-grid-item icon="/images/menu/ht.png" text="黄金" bind:click="gotoGoods"/>
+    <van-grid-item icon="/images/menu/ht.png" text="可转债" bind:click="gotoGoods"/>
+    <van-grid-item icon="/images/menu/ht.png" text="外汇" bind:click="gotoGoods"/>
+    <van-grid-item icon="/images/menu/ht.png" text="其他" bind:click="gotoGoods"/>
+  </van-grid>
+
+  <!-- 底部 -->
+  <view class="trade">
+    <view class="title" bind:tap="vip"><van-icon name="vip-card-o"  />交易方法大全</view>
+<navigator class="link" url="/pkgA/pages/con/con" open-type="navigate">条件单综合版</navigator>
+<navigator class="link" url="/pkgA/pages/qua/qua" open-type="navigate">量价关系评测</navigator>
+<navigator class="link" url="/pkgA/pages/wrs/wrs" open-type="navigate">威廉指标仓位</navigator>
+</view>
+
+
+</view>
+<van-toast id="van-toast" position="center" />

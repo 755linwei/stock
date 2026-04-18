@@ -1,0 +1,39 @@
+
+<view class="container">
+  <text class="stockInfo">股票信息面板</text>
+  <van-row>
+  <van-col span="12">股票名称:<span>{{stockList[1]}}</span></van-col>
+  <van-col span="12">股票代码:<span>{{stockList[2]}}</span></van-col>
+</van-row>
+<van-row>
+  <van-col span="12">当前价格(收盘价):<span>{{stockList[3]}}</span></van-col>
+  <van-col span="12">开盘价:<span>{{stockList[5]}}</span></van-col>
+</van-row>
+<van-row>
+  <van-col span="12">最高价:<span>{{stockList[33]}}</span></van-col>
+  <van-col span="12">最低价:<span>{{stockList[34]}}</span></van-col>
+</van-row>
+<van-row>
+  <van-col span="12">成交量（手）:<span>{{stockList[6]}}</span></van-col>
+  <van-col span="12">量比:<span>{{stockList[49]}}</span></van-col>
+</van-row>
+<van-row>
+  <van-col span="12">涨幅:<span>{{stockList[32]}}</span></van-col>
+  <van-col span="12">换手率:<span>{{stockList[38]}}</span></van-col>
+</van-row>
+<van-row>
+  <van-col span="12">总市值:<span>{{stockList[44]}}</span></van-col>
+  <van-col span="12">均价:<span>{{stockList[51]}}</span></van-col>
+</van-row>
+<van-row>
+  <van-col span="12">振幅:<span>{{stockList[43]}}</span></van-col>
+  <van-col span="12">涨跌:<span>{{stockList[31]}}</span></van-col>
+</van-row>
+<van-row>
+  <van-col span="24">时间:<span>{{stockList[30]}}</span></van-col>
+ 
+</van-row>
+</view>
+
+
+

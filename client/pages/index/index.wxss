@@ -1,0 +1,54 @@
+
+
+.banner image{
+  width: 100%; /* 图片宽度拉伸至容器宽度 */
+  height: 100%; /* 图片高度拉伸至容器高度 */
+  object-fit: cover; /* 图片将覆盖整个容器区域，可能被裁剪 */
+}
+/* pages/market/market.wxss */
+.trade{
+  display: flex;
+  flex-direction:column ;
+  justify-content:center;
+  align-items: center;
+}
+.trade .title{
+  margin-top: 20px;
+  font-size:30px;
+  color: brown;
+  text-align: center;
+}
+
+.trade .link{
+  width: 100%;
+  margin-top: 10px;
+  text-align: center;
+  font-size:30px;
+  font-weight: 100;
+}
+.link:nth-child(3){
+background-color:lightcoral ;
+}
+.link:nth-child(2){
+background-color: lightseagreen;
+}
+.link:nth-child(4){
+background-color: limegreen;
+}
+/* pages/index/index.wxss */
+
+/* 1. 修复图标点击区域过小的问题 */
+/* 选择器针对的是 van-notice-bar 组件内的 .van-icon 类 */
+.van-notice-bar .van-icon {
+  /* 使用 padding 来扩大点击热区，这是最推荐的方法 */
+  padding: 14px; /* 16px(原尺寸) + 14px*2 = 44px，达到推荐尺寸 */
+  /* 如果 padding 导致布局问题，可以使用透明边框或阴影来扩大热区 */
+  /* border: 14px solid transparent; */
+}
+
+/* 2. 修复文字颜色对比度不足的问题 */
+/* 强制设置通知栏的文字颜色为深色，确保在浅色背景上清晰可读 */
+.van-notice-bar {
+  color: #323233 !important; /* 使用深色文字，提高对比度 */
+  background-color: #fff7ed !important; /* 确保背景为浅色，可根据设计调整 */
+}

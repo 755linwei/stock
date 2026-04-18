@@ -1,0 +1,38 @@
+<!--pages/wrstore/wrstore.wxml-->
+<view class="container">
+  <text class="title">wr仓位计算</text>
+<view>初始满仓仓位:{{money}}</view>
+<input type="text" placeholder="请输入最新满仓仓位" bindinput="inputChange"/>
+<van-button type="warning"  bind:tap="changeMoney">修改满仓仓位</van-button>
+<view class="year">年线wr值：
+  <Select prop-array='{{selectArray}}' bind:sendValue="changeYear"></Select>
+  <!-- <span class="value">组件传递的值：{{yearData}}</span> -->
+</view>
+<view class="year">季线wr值：
+  <Select prop-array='{{selectArray}}' bind:sendValue="changeSeson"></Select>
+ 
+</view>
+<view class="year">月线wr值：
+  <Select prop-array='{{selectArray}}' bind:sendValue="changeMonth"></Select>
+ 
+</view>
+<view class="year">周线wr值：
+  <Select prop-array='{{selectArray}}' bind:sendValue="changeWeek"></Select>
+  
+</view>
+<view class="year">日线wr值：
+  <Select prop-array='{{selectArray}}' bind:sendValue="changeDay"></Select>
+ 
+</view>
+
+<van-button type="primary"  class="query" bindtap="changePage">请点击以更新以下数据</van-button>
+
+<view wx:if="{{average}}">实时仓位:{{m1.toPercent(average)}}</view>
+<wxs module='m1'>
+module.exports.toPercent=function(num){
+return num.toString()+'%'
+}
+</wxs>
+<view wx:if="{{showMoney}}">实时金额:￥：{{showMoney}}元</view>
+
+</view>

@@ -1,0 +1,37 @@
+
+<view class="header">
+  <view class="code-title"><span class="info"></span></view>
+    <input class="code-input" auto-focus placeholder="请输入股票代码（支持查询场内基金和股票）" bindinput="inputChange" value="{{inputValue}}"/>
+ 
+  <van-button round hairline type="primary"  class="query" bindtap="getstockList">查询</van-button>
+
+
+  <nowprice stockList="{{stockList}}" class="message" ></nowprice>
+
+ <view class="minline" hidden="{{!imgUrlKline||imgDayline}}"> k线图（支持显示A股的行情和场内基金）</view>
+ <label for="select">请选择</label>
+ <select name="" id="select">
+  <option value="">分时图</option>|
+ <option value="">日线图</option>|
+ <option value="">周线图</option>|
+ <option value="">月线图</option>|
+ </select>
+
+ 
+ <view class="imgout" >
+  <span class="info"></span><br/>
+  <image class="imgin" src="{{imgUrlKline}}" mode=""/>
+  <span class="info"></span><br/>
+  <image class="imgin" src="{{imgDayline}}" mode=""/>
+  <span class="info"></span><br/>
+  <image class="imgin" src="{{imgWeekline}}" mode=""/>
+  <span class="info"></span><br/>
+  <image class="imgin" src="{{imgMonthline}}" mode=""/>
+ </view>
+</view>
+
+  
+  
+
+ 
+

@@ -1,0 +1,45 @@
+.container{
+  color: black;
+}
+.container .head{
+  display: flex;
+  flex-direction: row;
+  font-size: medium;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.container .item {
+  flex-direction: row;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+.container .head text{
+  flex: 1;
+}
+.container .item text{
+  flex: 1;
+}
+.container .item .del{
+  flex: 1;
+}
+.container .van-popup{
+  display: block;
+text-align: center;
+}
+/* van-button {
+  margin: 0 auto;
+} */
+.del{
+  color: red;
+}
+/* van-icon{
+  color: red;
+  font-size: 20px;
+  width: 20px;
+  height: 20px;
+} */
+

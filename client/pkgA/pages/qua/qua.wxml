@@ -1,0 +1,39 @@
+
+<view class="container">
+  <text class="title">量价关系评测
+<span>注：</span>
+</text>
+<view class="view">
+  涨幅(%[如“5%”仅需输入一个“5”])：
+  <input class="input" auto-focus placeholder="请输入涨幅" bindinput="upRangeChange"/>
+近一周振幅(%)： 
+  <input class="input" auto-focus placeholder="请输入近一周振幅" bindinput="weekRangeChange"/>
+量比：
+  <input class="input" auto-focus placeholder="请输入网格交易持有股数" bindinput="vrChange"/>
+rsi（6）：
+  <input class="input" auto-focus placeholder="请输入rsi值" bindinput="rsiChange"/>
+
+</view>
+
+
+<view  catchtap ='resolvePricesitua'>
+     <view  bindtap='resolveVolume'>
+      <van-button type="primary"  class="query" bindtap="resolvePosition">获取您的股票处理信息</van-button>
+     </view>
+</view>
+<view class="continue" wx:if="relationship">
+  您的股票量价关系是： <text class="text" hidden="{{!relationship}}" >{{relationship}}</text>;
+  <view catchtap ="getStrategy">
+    <van-button type="warning"  class="query" bindtap="getStep">获取您的持股策略</van-button>
+  </view>
+
+</view>
+<!-- <view class="gradu" wx:if="{{step&&strategy}}"> -->
+<view class="rusults" wx:if="{{step&&strategy}}">
+ 您的股票处于<text class="text" >{{step}}</text>阶段；
+ 您的操作建议是<text class="text" >{{strategy}}</text>
+</view>
+
+
+
+</view>

@@ -1,0 +1,9 @@
+{
+  "usingComponents": {
+    "van-button": "@vant/weapp/button/index"
+   
+  },
+  "enablePullDownRefresh": true,
+  "backgroundColor": "#645903",
+  "backgroundTextStyle":"dark"
+}

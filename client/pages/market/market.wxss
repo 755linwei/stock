@@ -1,0 +1,58 @@
+/* pages/market/market.wxss */
+.header{
+  display: flex;
+  flex-direction:column ;
+}
+.code-title{
+ 
+  justify-content:center;
+  align-items: center;
+  text-align: center;
+  font-size:medium;
+  font-weight: 500;
+}
+.code-title .info{
+  font-size:small;
+  color: brown;
+  font-weight: 100;
+}
+.code-input{
+  margin-top: 20rpx;
+  background-color: rgb(230, 230, 230);
+  height: 100rpx;
+  width: 50%;
+  color:blue;
+  margin: 0 auto;
+  text-align: center;
+}
+.query{
+  justify-content:center;
+  align-items: center; 
+   height: 100rpx;
+  width: 100%; 
+  text-align: center;
+  line-height: 100rpx; 
+ }
+ .minline{
+   text-align: center;
+   font-size: medium;
+   margin: 10rpx auto;
+ }
+ .info{
+   color:salmon;
+ }
+ .imgout{
+ position: relative;
+ }
+ .imgin{
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translateX(-50%);
+ }
+ .message{
+  margin: 5px auto;
+ }
+ #select,label  { text-align: center;}
+
+ 
